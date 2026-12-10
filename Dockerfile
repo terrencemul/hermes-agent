@@ -1,4 +1,4 @@
-FROM nousresearch/hermes-agent:v0.22.7
+FROM nousresearch/hermes-agent:v1.0.0
 
 COPY start.sh /opt/hermes/railway-start.sh
 RUN chmod +x /opt/hermes/railway-start.sh
